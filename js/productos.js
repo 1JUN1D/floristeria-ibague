@@ -1099,7 +1099,8 @@ const products = [
                 price: 401000,
                 description: "Majestuosa corona fúnebre en trípode con base de pompones y claveles blancos, decorada con lirios orientales, rosas blancas y abundante follaje verde. Un tributo solemne y elegante que honra la memoria de quien partió.",
                 image: "assets/foto138.webp",
-                categories: ["funebre", "premium", "precio-alto"]
+                categories: ["funebre", "premium", "precio-alto"],
+                hidden: true
             },
             {
                 id: 139,
@@ -1107,7 +1108,8 @@ const products = [
                 price: 371000,
                 description: "Hermosa corona fúnebre en trípode con rosas rosadas, claveles rosados, pompones blancos, margaritas y lazo rosa decorativo. Una despedida llena de dulzura y amor. Ideal para honrar a mujeres especiales.",
                 image: "assets/foto139.webp",
-                categories: ["funebre", "premium", "precio-alto"]
+                categories: ["funebre", "premium", "precio-alto"],
+                hidden: true
             },
             {
                 id: 140,
@@ -1115,7 +1117,8 @@ const products = [
                 price: 141000,
                 description: "Arreglo fúnebre con surtido de flores amarillas y blancas incluyendo crisantemos, pompones y gypsophila con follaje verde y listón personalizado. Un homenaje cálido y luminoso que transmite paz y esperanza.",
                 image: "assets/foto140.webp",
-                categories: ["funebre", "precio-bajo"]
+                categories: ["funebre", "precio-bajo"],
+                hidden: true
             },
             {
                 id: 141,
@@ -1123,7 +1126,8 @@ const products = [
                 price: 208000,
                 description: "Elegante cubre caja en forma de cruz elaborado con rosas blancas, lirios orientales, claveles blancos y follaje verde. Un símbolo de fe y esperanza. Homenaje solemne y espiritual para despedir a un ser querido.",
                 image: "assets/foto141.webp",
-                categories: ["funebre", "precio-medio"]
+                categories: ["funebre", "precio-medio"],
+                hidden: true
             },
             {
                 id: 142,
@@ -1131,7 +1135,8 @@ const products = [
                 price: 231000,
                 description: "Arreglo fúnebre con girasoles radiantes, margaritas blancas y abundante follaje verde. Un tributo lleno de luz y esperanza que celebra la vida. Los girasoles simbolizan admiración y lealtad eterna.",
                 image: "assets/foto142.webp",
-                categories: ["funebre", "girasoles", "precio-medio"]
+                categories: ["funebre", "girasoles", "precio-medio"],
+                hidden: true
             },
             {
                 id: 143,
@@ -1139,7 +1144,8 @@ const products = [
                 price: 431000,
                 description: "Elaborado arreglo fúnebre de dos niveles con portarretrato, rosas rosadas, lirios, gerberas, eucalipto y variedad de flores en tonos rosa, lila y amarillo. Un homenaje personalizado y emotivo que honra la memoria con amor.",
                 image: "assets/foto143.webp",
-                categories: ["funebre", "premium", "precio-alto"]
+                categories: ["funebre", "premium", "precio-alto"],
+                hidden: true
             },
             {
                 id: 144,
@@ -1147,7 +1153,8 @@ const products = [
                 price: 439000,
                 description: "Imponente corona fúnebre en trípode con pompones blancos, rosas blancas, claveles y gypsophila abundante. Toda en tonos blancos puros que transmiten paz y serenidad. Un tributo elegante y solemne.",
                 image: "assets/foto144.webp",
-                categories: ["funebre", "pompones", "premium", "precio-alto"]
+                categories: ["funebre", "pompones", "premium", "precio-alto"],
+                hidden: true
             },
             {
                 id: 145,
@@ -1155,7 +1162,8 @@ const products = [
                 price: 315000,
                 description: "Trípode fúnebre con rosas naranjas, lirios blancos, hortensias verdes y variedad de flores con listón personalizado. Combinación de colores cálidos que celebran la vida. Un homenaje distinguido y memorable.",
                 image: "assets/foto145.webp",
-                categories: ["funebre", "precio-alto"]
+                categories: ["funebre", "precio-alto"],
+                hidden: true
             },
             {
                 id: 146,
@@ -1163,7 +1171,8 @@ const products = [
                 price: 260000,
                 description: "Elegante cubre caja con 20 rosas blancas, claveles blancos y abundante follaje verde. Diseño clásico y sobrio que transmite respeto y pureza. Un homenaje digno para despedir a un ser querido.",
                 image: "assets/foto146.webp",
-                categories: ["funebre", "precio-medio"]
+                categories: ["funebre", "precio-medio"],
+                hidden: true
             },
             {
                 id: 147,
@@ -1171,7 +1180,8 @@ const products = [
                 price: 290000,
                 description: "Majestuoso cubre caja con 50 rosas blancas premium y follaje verde con lazo blanco. Un manto de pureza y elegancia que cubre con amor. El tributo más distinguido para una despedida solemne.",
                 image: "assets/foto147.webp",
-                categories: ["funebre", "premium", "precio-medio"]
+                categories: ["funebre", "premium", "precio-medio"],
+                hidden: true
             },
             {
                 id: 148,
@@ -1179,7 +1189,8 @@ const products = [
                 price: 275000,
                 description: "Arreglo fúnebre con 40 rosas blancas, follaje verde abundante, palmas y lazo blanco con tarjeta personalizada. Un tributo elegante y generoso que expresa profundo respeto y cariño.",
                 image: "assets/foto148.webp",
-                categories: ["funebre", "precio-medio"]
+                categories: ["funebre", "precio-medio"],
+                hidden: true
             },
             {
                 id: 149,
@@ -1187,7 +1198,8 @@ const products = [
                 price: 330000,
                 description: "Trípode fúnebre con lirios blancos, rosas blancas, claveles, pompones y follaje verde con listón personalizado y lazo blanco. Un tributo clásico y solemne que honra con dignidad y respeto.",
                 image: "assets/foto149.webp",
-                categories: ["funebre", "precio-alto"]
+                categories: ["funebre", "precio-alto"],
+                hidden: true
             },
             {
                 id: 150,
@@ -1195,7 +1207,8 @@ const products = [
                 price: 476000,
                 description: "Imponente trípode fúnebre de gran tamaño con abundantes rosas blancas, gypsophila, palmas y follaje verde en cascada. El arreglo fúnebre más elegante y majestuoso. Un tributo premium para una despedida inolvidable.",
                 image: "assets/foto150.webp",
-                categories: ["funebre", "premium", "precio-alto"]
+                categories: ["funebre", "premium", "precio-alto"],
+                hidden: true
             },
             {
                 id: 151,
@@ -1203,7 +1216,8 @@ const products = [
                 price: 328000,
                 description: "Corona fúnebre clásica en trípode con base de pompones blancos, rosas blancas en la parte superior, gypsophila y follaje verde. Diseño tradicional y solemne que transmite respeto y paz eterna.",
                 image: "assets/foto151.webp",
-                categories: ["funebre", "precio-alto"]
+                categories: ["funebre", "precio-alto"],
+                hidden: true
             },
                         {
                 id: 152,
@@ -1211,7 +1225,8 @@ const products = [
                 price: 371000,
                 description: "Espectacular corona fúnebre en trípode con diseño yin-yang combinando pompones blancos y amarillos con gerberas rosadas y fucsia, rosas rojas, girasol y lirios. Una corona única y colorida que celebra la vida con amor.",
                 image: "assets/foto152.webp",
-                categories: ["funebre", "gerberas", "premium", "precio-alto"]
+                categories: ["funebre", "gerberas", "premium", "precio-alto"],
+                hidden: true
             },
             {
                 id: 153,
@@ -1228,7 +1243,8 @@ const products = [
                 price: 313000,
                 description: "Corona fúnebre tricolor en trípode con secciones de crisantemos amarillos, pompones blancos y rosas rojas con gypsophila, rodeada de abundante follaje verde y listón personalizado. Un tributo colorido y solemne.",
                 image: "assets/foto154.webp",
-                categories: ["funebre", "precio-alto"]
+                categories: ["funebre", "precio-alto"],
+                hidden: true
             },
             {
                 id: 155,
@@ -1236,7 +1252,8 @@ const products = [
                 price: 146000,
                 description: "Cubre caja fúnebre con pompones blancos, crisantemos, lirios y gypsophila abundante con listón personalizado. Arreglo sencillo y elegante en tonos blancos puros que transmite paz y serenidad.",
                 image: "assets/foto155.webp",
-                categories: ["funebre", "precio-bajo"]
+                categories: ["funebre", "precio-bajo"],
+                hidden: true
             },
             {
                 id: 156,
@@ -1244,7 +1261,8 @@ const products = [
                 price: 521000,
                 description: "Espectacular corona fúnebre en trípode con rosas blancas, orquídeas, girasoles, lirios amarillos y gypsophila. Combinación premium de flores selectas que honra con distinción y elegancia. Un tributo majestuoso e inolvidable.",
                 image: "assets/foto156.webp",
-                categories: ["funebre", "girasoles", "premium", "precio-alto"]
+                categories: ["funebre", "girasoles", "premium", "precio-alto"],
+                hidden: true
             },
             {
                 id: 157,
@@ -1252,7 +1270,8 @@ const products = [
                 price: 171000,
                 description: "Arreglo fúnebre con crisantemos blancos, claveles rojos, palmas y follaje verde con listón personalizado. Combinación clásica de rojo y blanco que expresa amor y respeto eterno.",
                 image: "assets/foto157.webp",
-                categories: ["funebre", "precio-bajo"]
+                categories: ["funebre", "precio-bajo"],
+                hidden: true
             },
             {
                 id: 158,
@@ -1260,7 +1279,8 @@ const products = [
                 price: 126000,
                 description: "Cubre caja fúnebre con crisantemos amarillos, pompones blancos y follaje verde con listón personalizado. Un arreglo cálido y luminoso que transmite esperanza y recuerdos alegres.",
                 image: "assets/foto158.webp",
-                categories: ["funebre", "precio-bajo"]
+                categories: ["funebre", "precio-bajo"],
+                hidden: true
             },
             {
                 id: 159,
@@ -1268,7 +1288,8 @@ const products = [
                 price: 290000,
                 description: "Imponente cruz fúnebre en trípode elaborada con pompones blancos, rosas rojas, gypsophila, eucalipto y follaje verde con lazo blanco. Símbolo de fe y amor eterno. Un tributo solemne y espiritual.",
                 image: "assets/foto159.webp",
-                categories: ["funebre", "precio-medio"]
+                categories: ["funebre", "precio-medio"],
+                hidden: true
             },
             {
                 id: 160,
@@ -1276,7 +1297,8 @@ const products = [
                 price: 294000,
                 description: "Corona fúnebre en forma de corazón con rosas rojas, pompones blancos, gypsophila y lazo rojo decorativo en trípode. Un símbolo de amor eterno que honra la memoria con pasión y ternura.",
                 image: "assets/foto160.webp",
-                categories: ["funebre", "precio-medio"]
+                categories: ["funebre", "precio-medio"],
+                hidden: true
             },
             {
                 id: 161,
@@ -1284,7 +1306,8 @@ const products = [
                 price: 235000,
                 description: "Corona fúnebre en trípode con rosas rojas, gypsophila y abundante follaje verde natural. Diseño orgánico y elegante que combina la pasión de las rosas con la frescura del verde. Un tributo único y distinguido.",
                 image: "assets/foto161.webp",
-                categories: ["funebre", "precio-medio"]
+                categories: ["funebre", "precio-medio"],
+                hidden: true
             },
             {
                 id: 162,
@@ -1292,7 +1315,8 @@ const products = [
                 price: 279000,
                 description: "Elegante trípode fúnebre con hortensias blancas, rosas blancas, lirios, cartuchos, snapdragons y variedad de flores blancas premium con abundante follaje verde. Un homenaje distinguido y sofisticado.",
                 image: "assets/foto162.webp",
-                categories: ["funebre", "premium", "precio-medio"]
+                categories: ["funebre", "premium", "precio-medio"],
+                hidden: true
             },
             {
                 id: 163,
@@ -2344,7 +2368,7 @@ const products = [
             {
                 id: 293,
                 name: "Nube de Lirios Rosados",
-                price: 180000,
+                price: 225000,
                 image: "assets/foto280.webp",
                 description: "Bouquet de lirios rosados y rosas rosadas rodeados de abundante gypsophila, envuelto en papel rosado con lazo e incluye tarjeta personalizada. Suave, romántico y muy aromático: los lirios se van abriendo con los días.",
                 categories: ["lirios", "rosas", "bouquets", "coreano", "precio-medio"]
@@ -2750,5 +2774,13 @@ const products = [
                 image: "assets/foto333.webp",
                 description: "Bouquet de lirio rosado, rosas rosadas, claveles, crisantemos, margaritas y astromelias, decorado con una tira de perlas y envuelto en papel rosado con lazo satinado e incluye tarjeta personalizada. Delicado, fresco y lleno de color para sorprender en cualquier ocasión.",
                 categories: ["lirios", "rosas", "bouquets", "precio-bajo"]
+            },
+            {
+                id: 344,
+                name: "Pasión 100 Rosas y Tulipanes",
+                price: 780000,
+                image: "assets/foto334.webp",
+                description: "Espectacular bouquet redondo de 100 rosas rojas con 10 tulipanes blancos, envuelto en papel negro con líneas doradas, decorado con moño negro satinado con perlas e incluye tarjeta personalizada. Un regalo imponente y elegante para una ocasión inolvidable.",
+                categories: ["rosas", "tulipanes", "bouquets", "premium", "precio-alto"]
             },
 ];
