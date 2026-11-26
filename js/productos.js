@@ -880,9 +880,9 @@ const products = [
                 id: 106,
                 name: "Majestuosidad de Girasoles",
                 price: 408000,
-                image: "assets/foto80.webp",
-                description: "Bouquet premium con 12 girasoles grandes, rosas blancas, follaje y tarjeta personalizada. Disponible en papel coreano. Reservar con 2 días de anticipación. Arreglo majestuoso e imponente para ocasiones que merecen lo mejor.",
-                categories: ["flores-amarillas", "rosas", "girasoles", "bouquets", "premium", "precio-alto"]
+                image: "assets/foto336.webp",
+                description: "Bouquet premium con 12 girasoles grandes y abundantes rosas color crema, eucalipto y mariposas doradas, envuelto en papel negro con borde dorado y mensaje “Feliz Cumpleaños”, incluye tarjeta personalizada. Reservar con 2 días de anticipación. Arreglo majestuoso e imponente para ocasiones que merecen lo mejor.",
+                categories: ["flores-amarillas", "rosas", "girasoles", "bouquets", "cumpleanos", "premium", "precio-alto"]
             },
             {
                 id: 107,
@@ -2673,10 +2673,10 @@ const products = [
             },
             {
                 id: 331,
-                name: "Congratulations en Rosa",
+                name: "Grado en Rosa Pastel",
                 price: 81000,
-                image: "assets/foto321.webp",
-                description: "Bouquet de rosas rosadas, margaritas rosadas, gypsophila y eucalipto con banda dorada “Congratulations” y birrete, envuelto en papel rosa palo con lazo crema e incluye tarjeta personalizada. Delicado y elegante para felicitar al graduado.",
+                image: "assets/foto335.webp",
+                description: "Bouquet de rosas color durazno, claveles rosados, crisantemos lila, gypsophila y eucalipto con birrete blanco de graduación, envuelto en papel rosado con lazo crema e incluye tarjeta personalizada. Delicado y elegante para felicitar en su día de grado.",
                 categories: ["graduacion", "rosas", "bouquets", "precio-bajo"]
             },
             {
