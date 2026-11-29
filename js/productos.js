@@ -359,7 +359,7 @@ const products = [
                         {
                 id: 43,
                 name: "Jardín de Primavera",
-                price: 142000,
+                price: 130000,
                 image: "assets/foto1.webp",
                 description: "Bouquet fresco y encantador con gerberas rosadas, pompones, manzanilla, rosas y claveles. Combinación delicada que transmite alegría y ternura. Envuelto en papel decorativo con tarjeta de la marca. Ideal para sorprender con frescura y color.",
                 categories: ["rosas", "gerberas", "bouquets", "precio-bajo"]
