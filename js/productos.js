@@ -2722,7 +2722,7 @@ const products = [
             {
                 id: 337,
                 name: "Celebración en Rosa",
-                price: 138000,
+                price: 148000,
                 image: "assets/foto327.webp",
                 description: "Bouquet de rosas fucsia, claveles rosados y durazno y astromelias con birrete de graduación, envuelto en papel rosado con lazo e incluye tarjeta personalizada. Alegre y lleno de color para felicitar al graduado.",
                 categories: ["graduacion", "rosas", "bouquets", "precio-bajo"]
@@ -2782,5 +2782,29 @@ const products = [
                 image: "assets/foto334.webp",
                 description: "Espectacular bouquet redondo de 100 rosas rojas con 10 tulipanes blancos, envuelto en papel negro con líneas doradas, decorado con moño negro satinado con perlas e incluye tarjeta personalizada. Un regalo imponente y elegante para una ocasión inolvidable.",
                 categories: ["rosas", "tulipanes", "bouquets", "premium", "precio-alto"]
+            },
+            {
+                id: 345,
+                name: "Graduada de Ensueño",
+                price: 338000,
+                image: "assets/foto337.webp",
+                description: "Gran bouquet de rosas rosadas y blancas decorado con mariposas doradas, birrete y pergamino de graduación con lazo rosa, envuelto en papel rosado con encaje de perlas. Abundante, delicado y elegante para celebrar en grande su día de grado.",
+                categories: ["graduacion", "rosas", "bouquets", "premium", "precio-alto"]
+            },
+            {
+                id: 346,
+                name: "Orgullo Rosado",
+                price: 90000,
+                image: "assets/foto338.webp",
+                description: "Bouquet de rosas rosadas con eucalipto fresco, envuelto en papel blanco con lazo lila e incluye tarjeta con mensaje personalizado. Sencillo, elegante y perfecto para decirle lo orgulloso que estás de ella.",
+                categories: ["rosas", "bouquets", "precio-bajo"]
+            },
+            {
+                id: 347,
+                name: "Gratitud en Rosa",
+                price: 169000,
+                image: "assets/foto339.webp",
+                description: "Bouquet de lirios blancos y rosados con rosas rosadas y gypsophila, envuelto en papel rosado y blanco con corazones y lazo rosa, incluye tarjeta con mensaje personalizado. Perfumado y romántico para agradecer y sorprender a alguien especial.",
+                categories: ["lirios", "rosas", "bouquets", "precio-medio"]
             },
 ];
