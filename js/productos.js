@@ -2794,7 +2794,7 @@ const products = [
             {
                 id: 346,
                 name: "Orgullo Rosado",
-                price: 90000,
+                price: 98000,
                 image: "assets/foto338.webp",
                 description: "Bouquet de rosas rosadas con eucalipto fresco, envuelto en papel blanco con lazo lila e incluye tarjeta con mensaje personalizado. Sencillo, elegante y perfecto para decirle lo orgulloso que estás de ella.",
                 categories: ["rosas", "bouquets", "precio-bajo"]
