@@ -39,7 +39,8 @@ const products = [
                 price: 32000,
                 image: "assets/foto83.webp",
                 description: "1 girasol presentado en cartulina negra con texto personalizado escrito a mano y lazo dorado. Detalle artístico y sentimental que combina la belleza del girasol con palabras desde el corazón. Regalo original y emotivo.",
-                categories: ["girasoles", "precio-bajo"]
+                categories: ["girasoles", "precio-bajo"],
+                hidden: true
             },
             {
                 id: 5,
@@ -188,7 +189,8 @@ const products = [
                 price: 75000,
                 image: "assets/foto104.webp",
                 description: "Delicado bouquet de rosas rosadas con eucalipto envuelto en papel blanco estilo minimalista. Sencillo, fresco y romántico. El detalle perfecto para decir 'te amo' con elegancia y naturalidad sin necesidad de excesos.",
-                categories: ["rosas", "bouquets", "coreano", "precio-bajo"]
+                categories: ["rosas", "bouquets", "coreano", "precio-bajo"],
+                hidden: true
             },
                         {
                 id: 23,
