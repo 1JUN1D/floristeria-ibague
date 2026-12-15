@@ -17,6 +17,10 @@ let currentSearchQuery = '';
 let LANDING_PRIORITY_TAG = '';
 
 // --- GENERAR CÓDIGO DE PRODUCTO ---
+function isArtificialRose(p) {
+    return (p.categories || []).includes('rosas-eternas') || p.artificialRoses === true;
+}
+
 function isArtificialTulip(p) {
     return p.artificialTulips === true || /tulip[aá]n(es)?\s+etern/i.test(p.description || '');
 }
@@ -192,6 +196,7 @@ function renderProducts(filters = [], limit = null) {
                     <h3>${product.name}</h3>
                     <p>${product.description}</p>
                     ${isArtificialTulip(product) ? `<div class="product-notice product-notice-artificial"><span class="product-notice-icon">\u{1F337}</span><span><strong>Tulipanes artificiales:</strong> los tulipanes de este arreglo son eternos (artificiales), no son flores naturales.</span></div>` : ''}
+                    ${isArtificialRose(product) ? `<div class="product-notice product-notice-artificial"><span class="product-notice-icon">\u{1F339}</span><span><strong>Rosas artificiales:</strong> las rosas eternas de este arreglo son artificiales, no son flores naturales.</span></div>` : ''}
                     ${product.categories.includes('funebre') ? `<div class="product-notice"><span class="product-notice-icon">\u{2139}\u{FE0F}</span>Este arreglo se elabora con la flor disponible del día, logrando un diseño lo más similar posible a la imagen.</div>` : `<div class="product-notice"><span class="product-notice-icon">\u{2139}\u{FE0F}</span>Las flores, colores y detalles decorativos pueden variar según la disponibilidad del día. Conservamos el estilo, el tamaño y el valor del arreglo.</div>`}
                     ${product.gift ? `<div class="product-gift"><span class="product-gift-icon">\u{1F381}</span>${product.gift}</div>` : ''}
                     <div class="product-footer">
