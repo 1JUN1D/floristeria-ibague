@@ -353,10 +353,10 @@ const products = [
             {
                 id: 42,
                 name: "Princesa Rosada",
-                price: 146000,
+                price: 85000,
                 image: "assets/foto88.webp",
                 description: "Elegante bouquet de rosas rosadas con ramas de eucalipto, envuelto en papel blanco y rosa con lazo delicado. Estilo coreano fresco y romántico con tarjeta decorativa. Perfecto para sorprender a alguien especial con dulzura y estilo.",
-                categories: ["rosas", "bouquets", "coreano", "precio-medio"]
+                categories: ["rosas", "bouquets", "coreano", "precio-bajo"]
             },
                         {
                 id: 43,
