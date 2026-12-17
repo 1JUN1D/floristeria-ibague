@@ -674,10 +674,10 @@ const products = [
             {
                 id: 81,
                 name: "Enamoradito de Ti",
-                price: 213000,
-                image: "assets/foto92.webp",
-                description: "Caja cilíndrica rosa con abundantes rosas fucsia frescas perfectamente acomodadas, decorada con lazo de cinta rosa. Presentación elegante tipo hat box que impacta a primera vista. Un regalo lleno de color y romance.",
-                categories: ["rosas", "cajas", "premium", "precio-medio"]
+                price: 260000,
+                image: "assets/foto341.webp",
+                description: "Caja negra en forma de corazón repleta de rosas rojas frescas, con 3 chocolates Ferrero Rocher, lazo negro satinado e incluye tarjeta personalizada. Elegante, romántica y llena de pasión para sorprender a esa persona especial.",
+                categories: ["rosas", "cajas", "chocolates", "premium", "precio-alto"]
             },
                         {
                 id: 82,
@@ -1010,8 +1010,8 @@ const products = [
                 id: 123,
                 name: "Un Amor tan Dulce",
                 price: 155000,
-                description: "Canasta de mimbre con rosas rosadas, margaritas, gypsophila abundante y lazo rosa decorativo. Un arreglo dulce y delicado que expresa amor tierno. Perfecto para enamorar, sorprender o simplemente alegrar el día de alguien especial.",
-                image: "assets/foto123.webp",
+                description: "Canasta de mimbre con rosas rosadas, claveles rosados, margaritas blancas y gypsophila, decorada con mariposa dorada y lazo rosa. Un arreglo dulce y delicado que expresa amor tierno, perfecto para enamorar, sorprender o simplemente alegrar el día de alguien especial.",
+                image: "assets/foto340.webp",
                 categories: ["rosas", "canastas", "precio-medio"]
             },
             {
